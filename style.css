@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    body {
+      background: #f4f4f4;
+      font-family: Arial;
+    }
+    h1 {
+      color: blue;
+    }
+    p {
+      color: gray;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Hello World</h1>
+  <p>This is a simple page.</p>
+
+</body>
+</html>
